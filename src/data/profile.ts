@@ -11,7 +11,7 @@ export const profile = {
   github: "https://github.com/sigma-x-vs",
   // Public copy: no phone number. Replace the file in public/ to update it.
   resume: "/Vishal_Sonwane_AI_Engineer_Resume.pdf",
-  site: "https://sigma-x-vs.github.io",
+  site: "https://vishalsonwane-ai.github.io",
 };
 
 // The card in the opening shows exactly this object, and its button copies it.

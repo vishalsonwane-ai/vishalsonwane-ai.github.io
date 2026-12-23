@@ -48,7 +48,7 @@ It stops if a decision is not the expected one.
 
 ## Publish
 
-1. Create a public repository named `sigma-x-vs.github.io` and push this folder to `main`.
+1. Create a public repository named `vishalsonwane-ai.github.io` and push this folder to `main`.
 2. In the repository, open Settings, then Pages, and set Source to **GitHub Actions**.
 3. Run the workflow "Deploy to GitHub Pages" from the Actions tab if it did not start by itself.
 
