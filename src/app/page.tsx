@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
 import { Pipeline } from "@/components/Pipeline";
+import { Platform } from "@/components/Platform";
 import { Projects } from "@/components/Projects";
 import { Stack } from "@/components/Stack";
 import { Timeline } from "@/components/Timeline";
@@ -17,6 +18,7 @@ export default function Home() {
       <Navbar />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <Platform />
         <Pipeline />
         <Projects />
         <Timeline />

@@ -10,7 +10,7 @@ const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrai
 
 const title = `${profile.name}, ${profile.role}`;
 const description =
-  "AI agents that carry out real purchasing, invoice and vendor work in SAP and Oracle NetSuite, with human approval. Projects, measured results and experience.";
+  "AI engineer building Kanverse Agent Studio, an AI agent platform where companies create, connect and run their own agents. The parts I built, projects and measured results.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.site),

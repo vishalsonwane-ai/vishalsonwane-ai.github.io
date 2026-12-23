@@ -1,1 +1,1 @@
-Vishal Sonwane, AI Engineer, beside a five-step agent pipeline: query, RAG, agent, guardrails and chat
+Vishal Sonwane, AI Engineer, building Kanverse Agent Studio, an AI agent platform, beside five of its parts: agent builder, workflow canvas, MCP tools, knowledge and usage

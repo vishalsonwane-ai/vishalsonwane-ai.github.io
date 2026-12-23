@@ -8,7 +8,7 @@ export const job = {
 export const products = [
   {
     title: "Kanverse Agent Studio",
-    about: "AI agent platform with 60+ workflow steps, RAG, MCP servers and chat in Teams, Slack and WhatsApp.",
+    about: "An AI agent platform. Teams build agents on a visual canvas or by describing them in chat, give them documents, MCP tools and business systems, and run them in Teams, Slack and WhatsApp with human approval.",
     points: [
       "Designed a direct tool-calling mode for MCP that sends exact values to business systems without the LLM changing them. Moved **26 workflow steps** to it, and they run **3-5x faster**.",
       "Built the AI usage and billing system: token tracking, limit checks before each request, and cost by customer and model.",

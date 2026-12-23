@@ -60,7 +60,7 @@ export function Timeline() {
   return (
     <section id="experience" tabIndex={-1} className="border-y border-line/70 bg-ink/40">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
-        <SectionHeading number="04" title="Experience and education" />
+        <SectionHeading number="05" title="Experience and education" />
         <div ref={ref} className="relative mt-12">
           <div aria-hidden className="absolute bottom-0 left-[9.5px] top-3 w-px bg-line sm:left-[17.5px]" />
           <motion.div aria-hidden style={{ scaleY }} className="absolute bottom-0 left-[9.5px] top-3 w-px origin-top bg-gradient-to-b from-live to-cyan sm:left-[17.5px]" />

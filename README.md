@@ -20,6 +20,7 @@ All text and numbers are in `src/data`. The components only draw them.
 | File | What it holds |
 |---|---|
 | `profile.ts` | Name, tagline, status line, links, the `whoami.json` card and the four counters |
+| `platform.ts` | Kanverse Agent Studio: what each part does, and what I built in it |
 | `pipeline.ts` | The five layers of the agent graph |
 | `projects.ts` | Project cards, their numbers and links |
 | `experience.ts` | Work, awards and education |

@@ -44,7 +44,7 @@ export function Hero() {
             <Tokens tokens={lineTokens} shown={step - roleTokens.length} end />
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a href="#projects" className="inline-flex min-h-12 items-center gap-2 rounded-lg bg-text px-5 font-medium text-ink transition-transform hover:-translate-y-0.5">See projects <Down /></a>
+            <a href="#platform" className="inline-flex min-h-12 items-center gap-2 rounded-lg bg-text px-5 font-medium text-ink transition-transform hover:-translate-y-0.5">See the platform <Down /></a>
             <a href={`mailto:${profile.email}`} className="inline-flex min-h-12 items-center rounded-lg border border-line bg-card px-5 font-medium transition-transform hover:-translate-y-0.5">Email me</a>
             <button type="button" onClick={finish} tabIndex={done ? -1 : 0} aria-hidden={done} className={`min-h-12 px-2 font-mono text-sm text-soft transition-opacity hover:text-text ${done ? "pointer-events-none opacity-0" : ""}`}>
               Skip typing

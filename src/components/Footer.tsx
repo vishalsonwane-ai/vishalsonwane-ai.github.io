@@ -22,7 +22,7 @@ export function Footer() {
         <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.2fr]">
           <div>
             <h2 className="text-4xl font-semibold tracking-tight sm:text-5xl">Let’s talk</h2>
-            <p className="mt-4 max-w-md text-lg leading-relaxed text-soft">If you are building agents that must work inside real business systems, I would like to hear about it.</p>
+            <p className="mt-4 max-w-md text-lg leading-relaxed text-soft">If you are building an agent platform, or agents that must work inside real business systems, I would like to hear about it.</p>
           </div>
           <div className="min-w-0 rounded-xl border border-line bg-card p-5 font-mono text-sm sm:p-7">
             <p><span className="text-live">$</span> contact --list</p>

@@ -43,7 +43,7 @@ export function Navbar() {
           <ul className="flex font-mono text-[13px]">
             {sections.map((s) => (
               <li key={s.id}>
-                <a href={`#${s.id}`} aria-current={current === s.id ? "true" : undefined} className={`relative block rounded-md px-3 py-2 transition-colors hover:text-text ${current === s.id ? "text-text" : "text-soft"}`}>
+                <a href={`#${s.id}`} aria-current={current === s.id ? "true" : undefined} className={`relative block rounded-md px-2 py-2 xl:px-3 transition-colors hover:text-text ${current === s.id ? "text-text" : "text-soft"}`}>
                   {current === s.id && <motion.span layoutId="nav" className="absolute inset-0 -z-10 rounded-md border border-line bg-raise" transition={{ type: "spring", stiffness: 420, damping: 34 }} />}
                   <span className="text-live">{s.number}.</span> {s.label}
                 </a>

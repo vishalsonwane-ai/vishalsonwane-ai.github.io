@@ -20,7 +20,7 @@ export const stages: Stage[] = [
       "Usage limits are checked before each request",
       "Tokens and cost are tracked by customer and model",
     ],
-    proof: { value: "60+", label: "workflow steps on the agent platform I work on", source: "Kanverse Agent Studio" },
+    proof: { value: "60+", label: "kinds of workflow step on the agent platform I build", source: "Kanverse Agent Studio" },
   },
   {
     id: "rag",

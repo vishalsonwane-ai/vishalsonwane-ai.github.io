@@ -118,7 +118,7 @@ export function Pipeline() {
     <section id="pipeline" tabIndex={-1} className="border-y border-line/70 bg-ink/40">
       <div ref={section} className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <SectionHeading number="02" title="How my agents work">
+          <SectionHeading number="03" title="Inside one agent request">
             One request, five layers. Choose a layer to see what I used there and what I measured.
           </SectionHeading>
           <button type="button" onClick={trace} disabled={tracing} className="flex min-h-11 items-center gap-2 rounded-lg border border-line bg-card px-4 font-mono text-[13px] text-text transition-opacity disabled:opacity-60">

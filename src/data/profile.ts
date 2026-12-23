@@ -3,7 +3,7 @@ export const profile = {
   role: "AI Engineer",
   // Streamed word by word in the opening.
   tagline:
-    "I build AI agents that carry out real purchasing, invoice and vendor work in SAP and Oracle NetSuite, and stop when a person should decide.",
+    "I build Kanverse Agent Studio, an AI agent platform where companies create, connect and run their own agents.",
   // Shown next to the green light. Change or empty this text when it is no longer true.
   status: "ONLINE // OPEN TO AI ENGINEERING ROLES",
   email: "vishal.sonwane2511@gmail.com",
@@ -20,25 +20,27 @@ export const whoami = {
   role: profile.role,
   location: "Pune, India",
   experience: "4+ years in enterprise software",
-  focus: ["AI agents", "LLM applications", "RAG", "MCP tool calling", "Human-in-the-loop"],
+  building: "Kanverse Agent Studio, an AI agent platform",
+  focus: ["Agent workflows", "MCP tool calling", "RAG", "LLM services", "Usage and billing"],
   stack: ["Python", "FastAPI", "Node.js", "Next.js", "Qdrant", "Azure"],
   works_inside: ["SAP S/4HANA", "Oracle NetSuite", "Oracle EBS"],
 };
 
 export const sections = [
   { id: "about", number: "01", label: "about" },
-  { id: "pipeline", number: "02", label: "pipeline" },
-  { id: "projects", number: "03", label: "projects" },
-  { id: "experience", number: "04", label: "experience" },
-  { id: "stack", number: "05", label: "stack" },
+  { id: "platform", number: "02", label: "platform" },
+  { id: "pipeline", number: "03", label: "pipeline" },
+  { id: "projects", number: "04", label: "projects" },
+  { id: "experience", number: "05", label: "experience" },
+  { id: "stack", number: "06", label: "stack" },
 ];
 
 export type Metric = { from: number; to: number; prefix?: string; suffix?: string; label: string };
 
 // Every figure is from the resume.
 export const metrics: Metric[] = [
+  { from: 0, to: 60, suffix: "+", label: "kinds of workflow step on the agent platform I build" },
   { from: 3, to: 5, prefix: "3-", suffix: "x", label: "faster, for 26 workflow steps moved to direct MCP tool calls" },
   { from: 0, to: 60, prefix: "~", suffix: "%", label: "less memory in a Node.js service, from 260 MB to 100 MB" },
-  { from: 0, to: 100000, suffix: "+", label: "records scanned per query, replaced by fast index lookups" },
-  { from: 0, to: 16, suffix: " tools", label: "in ProcureAI, from purchase request to purchase order" },
+  { from: 0, to: 16, suffix: " tools", label: "in ProcureAI, an agent I built on the platform" },
 ];

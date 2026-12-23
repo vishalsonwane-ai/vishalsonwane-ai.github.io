@@ -10,7 +10,7 @@ const pill = { hide: { opacity: 0, scale: 0.7, y: 8 }, show: { opacity: 1, scale
 export function Stack() {
   return (
     <section id="stack" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
-      <SectionHeading number="05" title="Stack" />
+      <SectionHeading number="06" title="Stack" />
       <div className="mt-10 border-b border-line">
         {stack.map((g) => (
           <div key={g.group} className="grid gap-4 border-t border-line py-6 md:grid-cols-[15rem_1fr]">
